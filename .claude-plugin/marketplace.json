@@ -1,10 +1,10 @@
 {
-  "name": "skydiver",
-  "description": "skydiver's marketplace — the claude-sdd-team SDD multi-agent plugin.",
+  "name": "sdd-team",
+  "description": "skydiver's marketplace — the sdd-team SDD multi-agent plugin.",
   "owner": { "name": "Martín M." },
   "plugins": [
     {
-      "name": "claude-sdd-team",
+      "name": "sdd-team",
       "source": "./",
       "description": "SDD multi-agent team: orchestrator + 6 specialists, opt-in via /sdd."
     }

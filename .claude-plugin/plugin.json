@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "claude-sdd-team",
+  "name": "sdd-team",
   "description": "SDD multi-agent team: orchestrator + 6 specialists, opt-in via /sdd.",
   "version": "0.1.0",
   "author": { "name": "Martín M." },

@@ -1,4 +1,4 @@
-# claude-sdd-team
+# sdd-team
 
 A Claude Code plugin that brings a structured, multi-agent Software-Driven Development (SDD) team to any project. Six specialist subagents — explorer, documentator, planner, implementer, tester-reviewer, and hacker — work in a strict dependency chain coordinated by an opt-in orchestrator command.
 
@@ -7,8 +7,8 @@ A Claude Code plugin that brings a structured, multi-agent Software-Driven Devel
 ## Install
 
 ```
-claude plugin marketplace add skydiver/claude-sdd-team
-claude plugin install claude-sdd-team@skydiver
+claude plugin marketplace add skydiver/claude-plugins
+claude plugin install sdd-team@skydiver
 ```
 
 ---
